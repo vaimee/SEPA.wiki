@@ -1,2 +1,2 @@
 * [SPARQL Event Processing Architecture](https://github.com/arces-wot/SEPA/wiki/SPARQL-11-SE-Protocol)
-* [JSON SPARQL Application Profile](https://github.com/arces-wot/W3C-Recommendation-Drafts/blob/master/sap-documentation.html)
+* [JSON SPARQL Application Profile](https://github.com/arces-wot/SEPA/wiki/JSON-SPARQL-Application-Profile)
