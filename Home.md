@@ -15,17 +15,6 @@ The SEPA is framed within W3C Recommendations as shown in the following figure.
 
 Please refer to [vaimee-documentation](https://github.com/vaimee/sepa-documentation) for a set of **W3C Recommendation drafts** we are writing about the SEPA. The SEPA, as an interoperability platform, aims supporting the development of [Web of Things applications](https://www.w3.org/WoT/).
 
-## HOW TO :page_facing_up:
-> Are you in hurry? You do not have time to read the following sections? You cannot wait trying SEPA? :smile:
-
-Here the steps to follow:
-
-1. `git clone https://github.com/vaimee/sepatools.git` (or `download` a [ZIP](https://github.com/vaimee/sepatools/archive/master.zip) if you just want to evaluate it)
-2. Move to the `build` directory of the repository (first `unzip` the archive if you have preferred to download it on step 1)
-3. Open a shell (a command prompt) from that directory and type: `java -jar blazegraph.jar`
-4. Open a new shell (a command prompt) from the same directory and type: `java -jar SEPAEngine.jar -Dcom.sun.management.config.file=management.properties`
-5. The `-Dcom.sun.management.config.file=management.properties` command line argument allows to monitor the SEPA Engine using [JMX](http://www.oracle.com/technetwork/articles/java/javamanagement-140525.html). You can open a new shell (yes, the third one...sorry for that :smile:) and type `jconsole` . Once the console windows is up, select the **Remote Process** checkbox, type **localhost:5555** and use **root** as username and password (this is just a demo :bowtie:). Now you can see (and change) some engine parameters.
-
 ## SEPA framework :panda_face:
 The SEPA software framework is shown in the following figure.  
 
@@ -34,7 +23,7 @@ The SEPA software framework is shown in the following figure.
 ## SEPA Engine :dog:
 The SEPA engine is designed to run on top of a [SPARQL 1.1 Processing Service](https://www.w3.org/TR/sparql11-protocol/).
 
-![](images/engine.png)
+![](https://github.com/arces-wot/sepa/blob/master/images/engine.png)
 
 There are several SPARQL endpoint implementations and the number of online SPARQL endopoints is increasing. The SEPA can be locally evaluated using one of them, like [Virtuoso](https://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VOSSparqlProtocol), [Fuseki](https://jena.apache.org/documentation/serving_data/) or [Blazegraph](https://wiki.blazegraph.com/wiki/index.php/Main_Page) just to name a few. The current implementation has been tested on Blazegraph.
 
@@ -43,7 +32,7 @@ There are several SPARQL endpoint implementations and the number of online SPARQ
 ## SEPA APIs - including Application Design Pattern (ADP) libraries :rabbit2:
 If you want to save your time, reuse and share components and contribute to the community, please follow this pattern:
 
-![](pattern.jpg)
+![]((https://github.com/arces-wot/sepa/blob/master/images/pattern.png))
 
 :star: Start implementing a new **SEPApp** :star:
 
