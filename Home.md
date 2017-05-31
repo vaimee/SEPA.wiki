@@ -30,8 +30,11 @@ The SEPA engine is designed to run on top of a [SPARQL 1.1 Processing Service](h
 
 There are several SPARQL endpoint implementations and the number of online SPARQL endopoints is increasing. The SEPA can be locally evaluated using one of them, like [Virtuoso](https://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VOSSparqlProtocol), [Fuseki](https://jena.apache.org/documentation/serving_data/) or [Blazegraph](https://wiki.blazegraph.com/wiki/index.php/Main_Page) just to name a few. The current implementation has been tested on Blazegraph.
 
-## APIs - SPARQL 1.1 SE Protocol client side
-If you want to save your time, reuse and share components and contribute to the community, please follow this pattern:
+## API - SPARQL 1.1 SE Protocol client side
+TODO
+
+## API - Application Design Pattern Library
+TODO
 
 ## Contact info
 SEPA stands for *SPARQL Event Processing Architecture* and represent the main research area of the [**Web of Things**](http://wot.arces.unibo.it) working group of [**ARCES**](http://www.arces.unibo.it) (*Advanced Research Center on Electronic Systems*) - [**University of Bologna**](http://www.unibo.it). This repository is maintained by:
