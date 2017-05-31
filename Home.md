@@ -29,7 +29,7 @@ Here the steps to follow:
 ## SEPA framework :panda_face:
 The SEPA software framework is shown in the following figure.  
 
-![](/images/SW_framework.png)
+![](https://github.com/arces-wot/sepa/blob/master/images/SW_framework.png)
 
 ## SEPA Engine :dog:
 The SEPA engine is designed to run on top of a [SPARQL 1.1 Processing Service](https://www.w3.org/TR/sparql11-protocol/).
