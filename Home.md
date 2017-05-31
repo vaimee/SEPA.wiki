@@ -12,6 +12,7 @@ SEPA is a publish-subscribe architecture designed to support information level i
 The SEPA is framed within W3C Recommendations as shown in the following figure.
 
 ![alt text][sepa]
+![](images/sepa.jpg)
 
 Please refer to [vaimee-documentation](https://github.com/vaimee/sepa-documentation) for a set of **W3C Recommendation drafts** we are writing about the SEPA. The SEPA, as an interoperability platform, aims supporting the development of [Web of Things applications](https://www.w3.org/WoT/).
 
