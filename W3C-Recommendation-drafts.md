@@ -1,2 +1,2 @@
-* SPARQL 1.1 Semantic Event Protocol
-* JSON SPARQL Application Profile
+* [SPARQL Event Processing Architecture](https://github.com/arces-wot/W3C-Recommendation-Drafts/blob/master/sparql-epa-documentation.html)
+* [JSON SPARQL Application Profile](https://github.com/arces-wot/W3C-Recommendation-Drafts/blob/master/sap-documentation.html)
