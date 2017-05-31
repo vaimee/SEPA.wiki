@@ -1,0 +1,1 @@
+[SPARQL Event Processing Architecture](https://github.com/arces-wot/W3C-Recommendation-Drafts/blob/master/sparql-epa-documentation.html)
