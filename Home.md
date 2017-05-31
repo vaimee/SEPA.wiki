@@ -3,7 +3,7 @@
 ###### Lucio Anneo Seneca
 
 # SPARQL Event Processing Architecture (SEPA)
-SEPA is a publish-subscribe architecture designed to support information level interoperability. The architecture is built on top of a generic SPARQL endpoint where publishers and subscribers use standard SPARQL Updates and Queries. Notifications about events (i.e., **changes in the RDF knowledge base**) are expressed in terms of added and removed SPARQL binding results since the previous notification, limiting the network overhead and facilitating notification processing at subscriber side. SEPA can support the development of smart space applications for the **Internet of Things** (IoT)
+SEPA is a publish-subscribe architecture designed to support information level interoperability. The architecture is built on top of a generic SPARQL endpoint where publishers and subscribers use standard SPARQL Updates and Queries. Notifications about events (i.e., **changes in the RDF knowledge base**) are expressed in terms of added and removed SPARQL binding results since the previous notification, limiting the network overhead and facilitating notification processing at subscriber side. SEPA can support the development of smart space applications for the **Web of Things** (WoT)
 
 >The main drawback of Semantic Web technologies concerns the low level of performance that makes it difficult to achieve responsiveness and scalability required in many IoT applications…Semantic Web technologies have been designed to process data sets consisting of big amounts of Resource Description Framework (RDF) triples that evolve constantly but at a much slower rate compared to the rate of elementary events occurring in the physical environment.
 
@@ -11,17 +11,19 @@ SEPA is a publish-subscribe architecture designed to support information level i
 
 The SEPA is framed within W3C Recommendations as shown in the following figure.
 
-![]((https://github.com/arces-wot/sepa/blob/master/images/sepa.jpg)
+![](https://github.com/arces-wot/sepa/blob/master/images/sepa.jpg)
 
-Please refer to [documentation](https://github.com/arces-wot/W3C-Recommendation-Drafts) for a set of **W3C Recommendation drafts** we are writing about the SEPA. The SEPA, as an interoperability platform, aims supporting the development of [Web of Things applications](https://www.w3.org/WoT/).
+Please refer to [documentation](...) for a set of **W3C Recommendation drafts** we are writing about the SEPA. 
 
 ## SEPA framework
 The SEPA software framework is shown in the following figure.  
 
 ![](https://github.com/arces-wot/sepa/blob/master/images/SW_framework.png)
 
+The SEPA software framework includes the following elements: engine, APIs, Application Design Pattern Library, and tools. The engine is the core component (server side) of the architecture. It implements the publish-subscribe mechanism and the [SPARQL 1.1 SE Protocol](...). APIs implementing the client side of the SPARQL 1.1 SE Protocol are available for several programming languages. Developers can also adopt the proposed application design pattern, based on the Producer-Aggregator-Consumer pattern. An application is specified by a JSON file (JSAP, JSON SPARQL Application Profile) including the SPARQL updates and SPARQL subscribes used by the application. JSAP specification can be found [here](...).
+The SEPA, as an interoperability platform, aims supporting the development of [Web of Things applications](https://www.w3.org/WoT/).
 
-## SEPA Engine :dog:
+## SEPA Engine
 The SEPA engine is designed to run on top of a [SPARQL 1.1 Processing Service](https://www.w3.org/TR/sparql11-protocol/).
 
 ![](https://github.com/arces-wot/sepa/blob/master/images/engine.png)
