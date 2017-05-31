@@ -13,14 +13,14 @@ The SEPA is framed within W3C Recommendations as shown in the following figure.
 
 ![](https://github.com/arces-wot/sepa/blob/master/images/sepa.jpg)
 
-Please refer to [documentation](...) for a set of **W3C Recommendation drafts** we are writing about the SEPA. 
+Please refer to [documentation](https://github.com/arces-wot/SEPA/wiki/W3C-Recommendation-drafts) for a set of **W3C Recommendation drafts** we are writing about the SEPA. 
 
 ## SEPA framework
 The SEPA software framework is shown in the following figure.  
 
 ![](https://github.com/arces-wot/sepa/blob/master/images/SW_framework.png)
 
-The SEPA software framework includes the following elements: engine, APIs, Application Design Pattern Library, and tools. The engine is the core component (server side) of the architecture. It implements the publish-subscribe mechanism and the [SPARQL 1.1 SE Protocol](...). APIs implementing the client side of the SPARQL 1.1 SE Protocol are available for several programming languages. Developers can also adopt the proposed application design pattern, based on the Producer-Aggregator-Consumer pattern. An application is specified by a JSON file (JSAP, JSON SPARQL Application Profile) including the SPARQL updates and SPARQL subscribes used by the application. JSAP specification can be found [here](...).
+The SEPA software framework includes the following elements: engine, APIs, Application Design Pattern Library, and tools. The engine is the core component (server side) of the architecture. It implements the publish-subscribe mechanism and the [SPARQL 1.1 SE Protocol](SPARQL 1.1 SE Protocol). APIs implementing the client side of the SPARQL 1.1 SE Protocol are available for several programming languages. Developers can also adopt the proposed application design pattern, based on the Producer-Aggregator-Consumer pattern. An application is specified by a JSON file (JSAP, JSON SPARQL Application Profile) including the SPARQL updates and SPARQL subscribes used by the application. JSAP specification can be found [here](JSON SPARQL Application Profile).
 The SEPA, as an interoperability platform, aims supporting the development of [Web of Things applications](https://www.w3.org/WoT/).
 
 ## SEPA Engine
