@@ -11,7 +11,6 @@ SEPA is a publish-subscribe architecture designed to support information level i
 
 The SEPA is framed within W3C Recommendations as shown in the following figure.
 
-![alt text][sepa]
 ![](images/sepa.jpg)
 
 Please refer to [vaimee-documentation](https://github.com/vaimee/sepa-documentation) for a set of **W3C Recommendation drafts** we are writing about the SEPA. The SEPA, as an interoperability platform, aims supporting the development of [Web of Things applications](https://www.w3.org/WoT/).
@@ -30,12 +29,12 @@ Here the steps to follow:
 ## SEPA framework :panda_face:
 The SEPA software framework is shown in the following figure.  
 
-![alt text][framework]
+![](/images/SW_framework.png)
 
 ## SEPA Engine :dog:
 The SEPA engine is designed to run on top of a [SPARQL 1.1 Processing Service](https://www.w3.org/TR/sparql11-protocol/).
 
-![alt text][engine]
+![](images/engine.png)
 
 There are several SPARQL endpoint implementations and the number of online SPARQL endopoints is increasing. The SEPA can be locally evaluated using one of them, like [Virtuoso](https://virtuoso.openlinksw.com/dataspace/doc/dav/wiki/Main/VOSSparqlProtocol), [Fuseki](https://jena.apache.org/documentation/serving_data/) or [Blazegraph](https://wiki.blazegraph.com/wiki/index.php/Main_Page) just to name a few. The current implementation has been tested on Blazegraph.
 
@@ -44,7 +43,7 @@ There are several SPARQL endpoint implementations and the number of online SPARQ
 ## SEPA APIs - including Application Design Pattern (ADP) libraries :rabbit2:
 If you want to save your time, reuse and share components and contribute to the community, please follow this pattern:
 
-![alt text][pattern]
+![](pattern.jpg)
 
 :star: Start implementing a new **SEPApp** :star:
 
@@ -75,8 +74,3 @@ Name | Email | On Github
 Luca Roffia | luca DOT roffia AT unibo DOT it | @lroffia
 Fabio Viola | fabio DOT viola AT unibo DOT it | @desmovalvo
 Francesco Antoniazzi | francesco DOT antoniazzi AT unibo DOT it | @fr4ncidir
-
-[sepa]: images/sepa.jpg "SPARQL Event Processing Architecture"
-[framework]: images/SW_framework.png "SEPA Framework"
-[engine]: images/engine.png "SEPA Engine"
-[pattern]: images/pattern.jpg "Application Design Pattern"
