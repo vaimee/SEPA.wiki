@@ -11,9 +11,10 @@ SEPA is a publish-subscribe architecture designed to support information level i
 
 The SEPA is framed within W3C Recommendations as shown in the following figure.
 
-![](https://github.com/arces-wot/sepa/blob/master/images/sepa.jpg)
+![](https://github.com/arces-wot/W3C-Recommendation-Drafts/blob/master/images/sepa.jpg)
 
-Please refer to [documentation](https://github.com/arces-wot/SEPA/wiki/W3C-Editor's-Drafts) for a set of **W3C Recommendation drafts** we are writing about the SEPA. 
+Please refer to [documentation](https://github.com/arces-wot/SEPA/wiki/W3C-Editor's-Drafts) for a set of **W3C Recommendation drafts** we are writing about the SEPA and follow the [link](softwareFramework) for more details about the SEPA software framework. 
+
 
 ## Software framework
 The SEPA software framework is shown in the following figure.  
