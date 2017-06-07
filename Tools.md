@@ -1,4 +1,4 @@
 This page contains the list of available tools for the SEPA.
 
-#Dashboard
+# Dashboard
 The SEPA Dashboard allows developers to test their application. The tool allows developer to load a [JSAP](https://wot.arces.unibo.it/TR/jsap.html) file and perform basic operations (update, query and subscribe).
