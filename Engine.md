@@ -1,4 +1,4 @@
-The SEPA Engine is the core component (server side) of the architecture. It implements the publish-subscribe mechanism and the [SPARQL 1.1 SE Protocol](https://wot.arces.unibo.it/TR/sparql11-se-protocol.html). The SEPA engine is designed to run on top of a [SPARQL 1.1 Processing Service](https://www.w3.org/TR/sparql11-protocol/).
+The SEPA Engine is the core component (server side) of the architecture. It implements the publish-subscribe mechanism and the [SPARQL 1.1 SE Protocol](https://wot.arces.unibo.it/TR/sparql11-se-protocol.html). The SEPA engine is designed to run on top of a generic [SPARQL 1.1 Processing Service](https://www.w3.org/TR/sparql11-protocol/).
 
 ![](https://github.com/arces-wot/W3C-Recommendation-Drafts/blob/master/images/engine.png)
 
