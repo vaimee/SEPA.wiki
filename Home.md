@@ -15,10 +15,10 @@ The SEPA is framed within W3C standards as shown in the following figure.
 
 Please refer to [documentation](https://github.com/arces-wot/SEPA/wiki/W3C-Editor's-Drafts) for a set of **W3C Editor's Drafts** we are writing about the SEPA.
 
-For more details about the **SEPA software framework**, please follow this [link](softwareFramework) . 
+For more details about the **SEPA software framework**, please follow this [link](Software-framework) . 
 
 ## Contact info
-SEPA stands for *SPARQL Event Processing Architecture* and represent the main research area of the [**Web of Things**](http://wot.arces.unibo.it) working group of [**ARCES**](http://www.arces.unibo.it) (*Advanced Research Center on Electronic Systems*) - [**University of Bologna**](http://www.unibo.it). This repository is maintained by:
+SEPA stands for *SPARQL Event Processing Architecture* and represent the main research area of the [**Web of Things**](http://wot.arces.unibo.it) Research Group of [**ARCES**](http://www.arces.unibo.it) (*Advanced Research Center on Electronic Systems*) - [**University of Bologna**](http://www.unibo.it). This repository is maintained by:
 
 Name | Email | On Github
 ---- | ----- | ---------
