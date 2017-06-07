@@ -5,4 +5,4 @@ The SEPA Dashboard allows developers to test their application. The tool allows 
 
 ![](https://github.com/arces-wot/W3C-Recommendation-Drafts/blob/master/images/DashboardJS.png)
 
-![](https://github.com/arces-wot/W3C-Recommendation-Drafts/blob/master/images/DashboardJAVA.png)
+![](https://github.com/arces-wot/W3C-Recommendation-Drafts/blob/master/images/DashboardJava.png)
