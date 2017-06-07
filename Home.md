@@ -13,7 +13,7 @@ The SEPA is framed within W3C Recommendations as shown in the following figure.
 
 ![](https://github.com/arces-wot/sepa/blob/master/images/sepa.jpg)
 
-Please refer to [documentation](https://github.com/arces-wot/SEPA/wiki/W3C-Recommendation-drafts) for a set of **W3C Recommendation drafts** we are writing about the SEPA. 
+Please refer to [documentation](https://github.com/arces-wot/SEPA/wiki/W3C-Editor's-Drafts) for a set of **W3C Recommendation drafts** we are writing about the SEPA. 
 
 ## Software framework
 The SEPA software framework is shown in the following figure.  
