@@ -18,4 +18,4 @@ Please refer to [documentation](https://github.com/arces-wot/SEPA/wiki/W3C-Edito
 For more details about the **SEPA software framework**, please follow this [link](Software-framework) . 
 
 ## Contact info
-SEPA stands for *SPARQL Event Processing Architecture* and represent the main research area of the [**Web of Things Research Group**](http://wot.arces.unibo.it) of [**ARCES**](http://www.arces.unibo.it) (*Advanced Research Center on Electronic Systems*) - [**University of Bologna**](http://www.unibo.it).
+SEPA stands for *SPARQL Event Processing Architecture* and it is promoted and maintained by the [**Web of Things Research Group**](http://wot.arces.unibo.it) @ [**ARCES**](http://www.arces.unibo.it) (*Advanced Research Center on Electronic Systems*) - [**University of Bologna**](http://www.unibo.it).
