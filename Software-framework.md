@@ -3,4 +3,4 @@ The SEPA software framework is shown in the following figure.
 
 ![](https://github.com/arces-wot/W3C-Recommendation-Drafts/blob/master/images/framework.png)
 
-The framework includes the following element: [engine](Engine), [client side API](Client-side-API) and [tools](Tools). 
+The framework includes the following elements: [engine](Engine), [client side API](Client-side-API) and [tools](Tools). 
