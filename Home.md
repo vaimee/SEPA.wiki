@@ -9,13 +9,9 @@ SEPA is a publish-subscribe architecture designed to support information level i
 
 ###### *A Semantic Publish-Subscribe Architecture for the Internet of Things, Luca Roffia, Francesco Morandi, Jussi Kiljander, Alfredo D’Elia, Fabio Vergari, Fabio Viola, Luciano Bononi, and Tullio Salmon Cinotti, IEEE Internet of Things Journal, DOI: 10.1109/JIOT.2016.2587380)*
 
-The SEPA is framed within W3C standards as shown in the following figure.
+The SEPA is framed within W3C standards as shown in the following figure. A set of **drafts** we are writing about SEPA can be found [here](https://github.com/arces-wot/SEPA/wiki/drafts). For more details about the **SEPA software framework**, please follow this [link](Software-framework).
 
 ![](https://github.com/arces-wot/W3C-Recommendation-Drafts/blob/master/images/sepa.jpg)
-
-A set of **drafts** we are writing about SEPA can be found [here](https://github.com/arces-wot/SEPA/wiki/drafts).
-
-For more details about the **SEPA software framework**, please follow this [link](Software-framework) . 
 
 ## Contact info
 SEPA stands for *SPARQL Event Processing Architecture* and it is promoted and maintained by the [**Web of Things Research Group**](http://wot.arces.unibo.it) @ [**ARCES**](http://www.arces.unibo.it), the *Advanced Research Center on Electronic Systems "Ercole De Castro"* of the [**University of Bologna**](http://www.unibo.it).
